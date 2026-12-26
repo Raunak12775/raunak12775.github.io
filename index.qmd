@@ -1,5 +1,6 @@
 ---
-title: "**Raunak Farhaz**"
+title: "**Dr. Raunak Farhaz**"
+subtitle: Scientist/Computational Chemist
 image: "images/profile.jpeg"
 about:
     template: solana
@@ -21,14 +22,14 @@ about:
 toc: false
 ---
 
-I have a PhD (_Dr. rer. nat._) in Theoretical Chemistry from Humboldt-Universität zu Berlin, Germany and my research expertise lies in **numerical methods and aspects of computational chemistry**.
+**Ph.D. in Computational Chemistry** from Humboldt-Universität zu Berlin and my research expertise lies in *Numerical Methods in Quantum Chemistry*.
 
 Look at the <a href="data/cv-academic.pdf" class="badge bg-danger text-decoration-none"><i class="bi bi-file-pdf"></i>&nbsp;Academic CV</a>
 or <a href="data/cv-technical.pdf" class="badge bg-primary text-decoration-none"><i class="bi bi-file-pdf"></i>&nbsp;Technical CV</a> for complete overview.
 
 
-I love to write pedagogic articles and essays which you will find in the <a href="resources/learn.qmd" class="badge rounded-pill bg-info text-dark text-decoration-none">Learn</a> and <a href="resources/blog.qmd" class="badge rounded-pill bg-info text-dark text-decoration-none">Blog</a> sections. 
+I love to write. Please find some pedagogic articles and essays in <a href="resources/teach.qmd" class="badge rounded-pill bg-info text-dark text-decoration-none">Teaching</a> and <a href="resources/blog.qmd" class="badge rounded-pill bg-info text-dark text-decoration-none">Blog</a> 
 
-I program in <span class="badge bg-transparent text-dark border border-dark"><img src="https://cdn.simpleicons.org/python/3776AB" width="13" style="vertical-align:-2px;">&nbsp;Python</span> <span class="badge bg-transparent text-dark border border-dark"><img src="https://cdn.simpleicons.org/cplusplus/00599C" width="13" style="vertical-align:-2px;">&nbsp;C++</span> <span class="badge bg-transparent text-dark border border-dark"><img src="https://cdn.simpleicons.org/julia/9558B2" width="13" style="vertical-align:-2px;">&nbsp;Julia</span> <span class="badge bg-transparent text-dark border border-dark"><img src="https://cdn.simpleicons.org/wolframmathematica/DD1100" width="13" style="vertical-align:-2px;">&nbsp;Mathematica</span> and <span class="badge bg-transparent text-dark border border-dark"><img src="https://cdn.simpleicons.org/fortran/734F96" width="13" style="vertical-align:-2px;">&nbsp;Fortran</span> and an ardent user of  <span class="badge bg-transparent text-dark border border-dark"><img src="https://cdn.simpleicons.org/linux/734F96" width="13" style="vertical-align:-2px;">&nbsp;Linux</span> from a very young age. 
+I program in  <span class="badge bg-transparent text-dark border border-dark"><img src="https://cdn.simpleicons.org/fortran/734F96" width="13" style="vertical-align:-2px;">&nbsp;Fortran</span> <span class="badge bg-transparent text-dark border border-dark"><img src="https://cdn.simpleicons.org/wolframmathematica/DD1100" width="13" style="vertical-align:-2px;">&nbsp;Mathematica</span> <span class="badge bg-transparent text-dark border border-dark"><img src="https://cdn.simpleicons.org/cplusplus/00599C" width="13" style="vertical-align:-2px;">&nbsp;C++</span> <span class="badge bg-transparent text-dark border border-dark"><img src="https://cdn.simpleicons.org/julia/9558B2" width="13" style="vertical-align:-2px;">&nbsp;Julia</span> <span class="badge bg-transparent text-dark border border-dark"><img src="https://cdn.simpleicons.org/python/3776AB" width="13" style="vertical-align:-2px;">&nbsp;Python</span> and a loyal <span class="badge bg-transparent text-dark border border-dark"><img src="https://cdn.simpleicons.org/linux/734F96" width="13" style="vertical-align:-2px;">&nbsp;Linux</span> user since 2012. 
 
 <a href="mailto:farhazraunak@gmail.com" class="badge bg-success text-decoration-none"><i class="bi bi-envelope"></i>&nbsp;Email</a> *me for collaborations*. 

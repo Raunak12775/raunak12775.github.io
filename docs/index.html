@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Raunak Farhaz – Raunak Farhaz</title>
+<title>Dr.&nbsp;Raunak Farhaz – Raunak Farhaz</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -28,7 +28,7 @@ ul.task-list li input[type="checkbox"] {
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
 <script src="site_libs/quarto-nav/headroom.min.js"></script>
-<link href="./images/favicon.svg" rel="icon" type="image/svg+xml">
+<link href="./images/favicon-2.svg" rel="icon" type="image/svg+xml">
 <script src="site_libs/clipboard/clipboard.min.js"></script>
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
@@ -38,7 +38,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-2ed7f7ae727038b1aa95f4c24ad3a3a6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-24c249589b9a455e79c8a91215b3d1da.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-e8034615b67b91dc61d32bf5e3feff7c.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "language": {
     "search-no-results-text": "No results",
@@ -56,8 +56,22 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 
-  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.js"></script>
+  <script>document.addEventListener("DOMContentLoaded", function () {
+ var mathElements = document.getElementsByClassName("math");
+ var macros = [];
+ for (var i = 0; i < mathElements.length; i++) {
+  var texText = mathElements[i].firstChild;
+  if (mathElements[i].tagName == "SPAN") {
+   katex.render(texText.data, mathElements[i], {
+    displayMode: mathElements[i].classList.contains('display'),
+    throwOnError: false,
+    macros: macros,
+    fleqn: false
+   });
+}}});
+  </script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.css">
 
 <script type="text/javascript">
 const typesetMath = (el) => {
@@ -96,8 +110,8 @@ window.Quarto = {
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a href="./index.html" class="navbar-brand navbar-brand-logo">
-    <img src="./images/favicon.svg" alt="" class="navbar-logo light-content">
-    <img src="./images/favicon.svg" alt="" class="navbar-logo dark-content">
+    <img src="./images/favicon-2.svg" alt="" class="navbar-logo light-content">
+    <img src="./images/favicon-2.svg" alt="" class="navbar-logo dark-content">
     </a>
   </div>
           <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
@@ -107,7 +121,7 @@ window.Quarto = {
             <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
     <a class="nav-link active" href="./index.html" aria-current="page"> 
-<span class="menu-text"><strong>Raunak Farhaz</strong></span></a>
+<span class="menu-text"><strong>Dr.&nbsp;Raunak Farhaz</strong></span></a>
   </li>  
 </ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
@@ -120,8 +134,8 @@ window.Quarto = {
 <span class="menu-text">Publications</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./resources/learn.html"> 
-<span class="menu-text">Learn</span></a>
+    <a class="nav-link" href="./resources/teach.html"> 
+<span class="menu-text">Teaching</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./resources/blog.html"> 
@@ -145,7 +159,8 @@ window.Quarto = {
     <div class="entity-contents">
       <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title"><strong>Raunak Farhaz</strong></h1>
+<h1 class="title"><strong>Dr.&nbsp;Raunak Farhaz</strong></h1>
+<p class="subtitle lead">Scientist/Computational Chemist</p>
 </div>
 <div class="quarto-title-meta">
   </div>
@@ -172,10 +187,10 @@ window.Quarto = {
   </a>
 </div>
       <div class="about-contents"><main class="content" id="quarto-document-content">
-<p>I have a PhD (<em>Dr.&nbsp;rer. nat.</em>) in Theoretical Chemistry from Humboldt-Universität zu Berlin, Germany and my research expertise lies in <strong>numerical methods and aspects of computational chemistry</strong>.</p>
+<p><strong>Ph.D.&nbsp;in Computational Chemistry</strong> from Humboldt-Universität zu Berlin and my research expertise lies in <em>Numerical Methods in Quantum Chemistry</em>.</p>
 <p>Look at the <a href="data/cv-academic.pdf" class="badge bg-danger text-decoration-none"><i class="bi bi-file-pdf"></i>&nbsp;Academic CV</a> or <a href="data/cv-technical.pdf" class="badge bg-primary text-decoration-none"><i class="bi bi-file-pdf"></i>&nbsp;Technical CV</a> for complete overview.</p>
-<p>I love to write pedagogic articles and essays which you will find in the <a href="./resources/learn.html" class="badge rounded-pill bg-info text-dark text-decoration-none">Learn</a> and <a href="./resources/blog.html" class="badge rounded-pill bg-info text-dark text-decoration-none">Blog</a> sections.</p>
-<p>I program in <span class="badge bg-transparent text-dark border border-dark"><img src="https://cdn.simpleicons.org/python/3776AB" width="13" style="vertical-align:-2px;">&nbsp;Python</span> <span class="badge bg-transparent text-dark border border-dark"><img src="https://cdn.simpleicons.org/cplusplus/00599C" width="13" style="vertical-align:-2px;">&nbsp;C++</span> <span class="badge bg-transparent text-dark border border-dark"><img src="https://cdn.simpleicons.org/julia/9558B2" width="13" style="vertical-align:-2px;">&nbsp;Julia</span> <span class="badge bg-transparent text-dark border border-dark"><img src="https://cdn.simpleicons.org/wolframmathematica/DD1100" width="13" style="vertical-align:-2px;">&nbsp;Mathematica</span> and <span class="badge bg-transparent text-dark border border-dark"><img src="https://cdn.simpleicons.org/fortran/734F96" width="13" style="vertical-align:-2px;">&nbsp;Fortran</span> and an ardent user of <span class="badge bg-transparent text-dark border border-dark"><img src="https://cdn.simpleicons.org/linux/734F96" width="13" style="vertical-align:-2px;">&nbsp;Linux</span> from a very young age.</p>
+<p>I love to write. Please find some pedagogic articles and essays in <a href="./resources/teach.html" class="badge rounded-pill bg-info text-dark text-decoration-none">Teaching</a> and <a href="./resources/blog.html" class="badge rounded-pill bg-info text-dark text-decoration-none">Blog</a></p>
+<p>I program in <span class="badge bg-transparent text-dark border border-dark"><img src="https://cdn.simpleicons.org/fortran/734F96" width="13" style="vertical-align:-2px;">&nbsp;Fortran</span> <span class="badge bg-transparent text-dark border border-dark"><img src="https://cdn.simpleicons.org/wolframmathematica/DD1100" width="13" style="vertical-align:-2px;">&nbsp;Mathematica</span> <span class="badge bg-transparent text-dark border border-dark"><img src="https://cdn.simpleicons.org/cplusplus/00599C" width="13" style="vertical-align:-2px;">&nbsp;C++</span> <span class="badge bg-transparent text-dark border border-dark"><img src="https://cdn.simpleicons.org/julia/9558B2" width="13" style="vertical-align:-2px;">&nbsp;Julia</span> <span class="badge bg-transparent text-dark border border-dark"><img src="https://cdn.simpleicons.org/python/3776AB" width="13" style="vertical-align:-2px;">&nbsp;Python</span> and a loyal <span class="badge bg-transparent text-dark border border-dark"><img src="https://cdn.simpleicons.org/linux/734F96" width="13" style="vertical-align:-2px;">&nbsp;Linux</span> user since 2012.</p>
 <p><a href="mailto:farhazraunak@gmail.com" class="badge bg-success text-decoration-none"><i class="bi bi-envelope"></i>&nbsp;Email</a> <em>me for collaborations</em>.</p>
 
 
@@ -586,7 +601,7 @@ window.Quarto = {
       &nbsp;
     </div>   
     <div class="nav-footer-center">
-<p><span class="math inline">\(\textcopyright\)</span> Raunak Farhaz | Berlin 2026</p>
+<p><span class="math inline">\copyright</span> Raunak Farhaz | Berlin 2026</p>
 </div>
     <div class="nav-footer-right">
       &nbsp;

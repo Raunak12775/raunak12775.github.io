@@ -48,7 +48,7 @@ div.csl-indent {
 
 <script src="../site_libs/quarto-nav/quarto-nav.js"></script>
 <script src="../site_libs/quarto-nav/headroom.min.js"></script>
-<link href="../images/favicon.svg" rel="icon" type="image/svg+xml">
+<link href="../images/favicon-2.svg" rel="icon" type="image/svg+xml">
 <script src="../site_libs/clipboard/clipboard.min.js"></script>
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
@@ -59,7 +59,7 @@ div.csl-indent {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-2ed7f7ae727038b1aa95f4c24ad3a3a6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-24c249589b9a455e79c8a91215b3d1da.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-e8034615b67b91dc61d32bf5e3feff7c.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "language": {
     "search-no-results-text": "No results",
@@ -77,8 +77,22 @@ div.csl-indent {
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 
-  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.js"></script>
+  <script>document.addEventListener("DOMContentLoaded", function () {
+ var mathElements = document.getElementsByClassName("math");
+ var macros = [];
+ for (var i = 0; i < mathElements.length; i++) {
+  var texText = mathElements[i].firstChild;
+  if (mathElements[i].tagName == "SPAN") {
+   katex.render(texText.data, mathElements[i], {
+    displayMode: mathElements[i].classList.contains('display'),
+    throwOnError: false,
+    macros: macros,
+    fleqn: false
+   });
+}}});
+  </script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.css">
 
 <script type="text/javascript">
 const typesetMath = (el) => {
@@ -109,7 +123,7 @@ window.Quarto = {
 
 </head>
 
-<body class="nav-fixed quarto-light">
+<body class="nav-fixed fullcontent quarto-light">
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -117,8 +131,8 @@ window.Quarto = {
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a href="../index.html" class="navbar-brand navbar-brand-logo">
-    <img src="../images/favicon.svg" alt="" class="navbar-logo light-content">
-    <img src="../images/favicon.svg" alt="" class="navbar-logo dark-content">
+    <img src="../images/favicon-2.svg" alt="" class="navbar-logo light-content">
+    <img src="../images/favicon-2.svg" alt="" class="navbar-logo dark-content">
     </a>
   </div>
           <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
@@ -128,7 +142,7 @@ window.Quarto = {
             <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
     <a class="nav-link" href="../index.html"> 
-<span class="menu-text"><strong>Raunak Farhaz</strong></span></a>
+<span class="menu-text"><strong>Dr.&nbsp;Raunak Farhaz</strong></span></a>
   </li>  
 </ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
@@ -141,8 +155,8 @@ window.Quarto = {
 <span class="menu-text">Publications</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../resources/learn.html"> 
-<span class="menu-text">Learn</span></a>
+    <a class="nav-link" href="../resources/teach.html"> 
+<span class="menu-text">Teaching</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="../resources/blog.html"> 
@@ -159,16 +173,7 @@ window.Quarto = {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
-    <h2 id="toc-title">On this page</h2>
-   
-  <ul>
-  <li><a href="#multiresolution-analysis" id="toc-multiresolution-analysis" class="nav-link active" data-scroll-target="#multiresolution-analysis">Multiresolution Analysis</a></li>
-  <li><a href="#molecules-in-strong-magnetic-field" id="toc-molecules-in-strong-magnetic-field" class="nav-link" data-scroll-target="#molecules-in-strong-magnetic-field">Molecules in strong magnetic Field</a></li>
-  </ul>
-</nav>
-    </div>
+    
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
@@ -191,38 +196,31 @@ window.Quarto = {
 </header>
 
 
-<section id="multiresolution-analysis" class="level2">
-<h2 class="anchored" data-anchor-id="multiresolution-analysis">Multiresolution Analysis</h2>
-<p>Multiresolution Analysis (MRA) brings an effective way to solve Schrödinger equation.</p>
-<p><span id="eq-se"><span class="math display">\[
-\hat{H}\Psi=E\Psi
-\tag{1}\]</span></span></p>
-<p>It is a real space numerical method used to project functions and operators with arbitrary precision given by the following formula.</p>
-<p><span id="eq-function-projection"><span class="math display">\[
-f^n (x)= \sum_k \sum_l  s^n_{kl} ~ \phi^n_{kl}(x)
-\tag{2}\]</span></span></p>
-<p>where <span class="math inline">\(f^n (x)\)</span> is the function resolved at <span class="math inline">\(n^{th}\)</span> level, <span class="math inline">\(\phi^n_{kl}(x)\)</span> are the scaling functions and <span class="math inline">\(s^n_{kl}\)</span> are the scaling coefficients. The scaling or basis functions are derived from Legendre Polynomials. For a detailed overview, book chapter written by Bischoff <span class="citation" data-cites="bischoff2019"><a href="#ref-bischoff2019" role="doc-biblioref">[1]</a></span> is a good starting point. Assuming the potential energy function in the system of interest is <span class="math inline">\(\hat{V}=V(r)\)</span> and the rearrangement of <a href="#eq-se" class="quarto-xref">Equation&nbsp;1</a> will give the following expression</p>
-<p><span id="eq-mra"><span class="math display">\[
-(\hat{T} + \hat{V})\Psi = E\Psi \quad \Longleftrightarrow \quad \Psi = -(\hat{T} - E)^{-1}\hat{V}\Psi \quad \Longleftrightarrow \quad \Psi = - G_{\mu} \hat{V} \Psi
-\tag{3}\]</span></span></p>
-<div class="callout callout-style-default callout-note no-icon callout-titled" title="Note">
+<p>I loved mathematics since school days and wanted to keep doing something with it in future as well. So, during my university days I wanted to learn something mathematical about chemistry. Finally, I found <em>quantum chemistry</em> and <em>statistical thermodynamics</em> to be my escape.</p>
+<section id="studying-basis-set-errors" class="level2">
+<h2 class="anchored" data-anchor-id="studying-basis-set-errors">Studying Basis Set Errors</h2>
+<p>My doctoral research concerned on quantifying Gaussian type (GTO) basis sets’ accuracy against complete-basis set (CBS) limit results of Multresolution Analysis (MRA). <span class="citation" data-cites="bischoff2019">[<a href="#ref-bischoff2019" role="doc-biblioref">1</a>]</span> The systems under consideration for the studies were molecules under extreme magnetic fields (<span class="math inline">B \approx 235 ~\mathrm{kT}</span>), where the errors from the GTOs can be so larger that the results are unable to interpret correct physics. I have shown that for larger systems beyond diatomics and higher spin states the threshold of reliability can be as lower as <span class="math inline">B=0.5~\mathrm{B_0}</span>. <span class="citation" data-cites="farhaz2025">[<a href="#ref-farhaz2025" role="doc-biblioref">2</a>]</span></p>
+</section>
+<section id="chemical-bonding-pedagogy" class="level2">
+<h2 class="anchored" data-anchor-id="chemical-bonding-pedagogy">Chemical Bonding Pedagogy</h2>
+<div class="callout callout-style-default callout-important no-icon callout-titled" title="Theodor Svedberg, Swedish Chemist">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>Note
+<span class="screen-reader-only">Important</span>Theodor Svedberg, Swedish Chemist
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Point to be noted here is that <span class="math inline">\(V(r)\)</span> can be any form of potential - Particle in a box, Simple harmonic oscillator, Hydrogen atom, Coulomb and Exchange from Hartree-Fock method etc.</p>
+<p>“There are no disciplines in nature, only phenomena.”</p>
 </div>
 </div>
-<p>The resulting equation above can be algorithmically considered to be a fixed point iteration problem. It can be self-consistently solved with a given good guess of <span class="math inline">\(\Psi\)</span>. At the end, MRA would produce results in complete basis set (CBS) limit being a real space grid based method.</p>
+<p>Unfortunately, we have a lot of disciplines in our science research at present and every discipline usually circle around a central question. For physics - ‘what are the laws or is the ultimate law of nature?’, for biology - ‘what is life?’, and for mathematics - ‘what is the language of our world?’. For chemistry, things began a bit differently, it started with alchemy - people mixing things to create newer things. Sometimes it came out to lift your mood, and sometimes it became a source of destruction. It was always majorly an experimental subject. But the advent of <em>quantum mechanics</em> gave chemistry a formal (mathematical) method to describe chemical behaviour. <span class="citation" data-cites="heitlerlondon1927">[<a href="#ref-heitlerlondon1927" role="doc-biblioref">3</a>]</span> With the advent of digital computers, the topic of computational chemistry made a boom. The debate about the presence of physical atom between Ernst Mach and Ludwig Boltzmann is similar to the topic of <strong>chemical bonding</strong> computational chemistry research. I believe that - ‘what is a chemical bond?’ is the central question of chemistry discipline. And my personal interest would be to make people understand ‘how a chemical bond is formed?’ in pedagogy. There is a lot of research done on the physical nature of chemical bonding by many computational chemists ranging from <em>Pauling</em>, <em>Coulson</em>, <em>Hellmann</em>, <em>Kutzelnigg</em>, <em>Ruedenberg</em>, and many more. Unfortunately, their works have not entered the graduate courses for physical chemistry textbooks. I anticipate that it would improve the understanding of young budding chemists about the necessity of having theoretical chemistry in an otherwise experimental subject.</p>
 </section>
-<section id="molecules-in-strong-magnetic-field" class="level2">
-<h2 class="anchored" data-anchor-id="molecules-in-strong-magnetic-field">Molecules in strong magnetic Field</h2>
-<p>Besides covalent and ionic bonding, there exists a third kind of distinct bonding which occurs primarily in presence of strong magnetic fields. There is a rehybridization of antibonding orbitals in the systems which are non-bonded in ambient atmospheres. For example, singlet He<sub>2</sub>, it does not have a primary binding interaction according to Molecular Orbital Theory (MOT). But it shows strong primary binding interaction with the increase in <span class="math inline">\(\mathbf{B}\)</span> values.</p>
+<section id="numerical-methods-in-quantum-chemistry" class="level2">
+<h2 class="anchored" data-anchor-id="numerical-methods-in-quantum-chemistry">Numerical Methods in Quantum Chemistry</h2>
+<p>With the introduction of Linear Combination of Atomic Orbitals (LCAO) in Molecular Orbital Theory (MOT) and Gaussian functions, the analytical integral calculations for two electron interactions became faster. This made the computational chemistry of thousands of electrons a routine thing. On the other hand numerical methods such as finite difference, finite element, and other grid based methods are not popularized enough because of their ‘curse of dimensions’ as the coefficients increase exponential to the number of dimensions. But in recent days, numerical grid based method based on multiwavelet bases called MRA became popular because of its adaptive resolution and highly accurate electronic structure calculation results. I am interested in the numerical methods in quantum chemistry.</p>
 
 
 
@@ -230,7 +228,13 @@ f^n (x)= \sum_k \sum_l  s^n_{kl} ~ \phi^n_{kl}(x)
 
 <div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" role="doc-bibliography" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading">References</h2><div id="refs" class="references csl-bib-body" data-entry-spacing="0" role="list">
 <div id="ref-bischoff2019" class="csl-entry" role="listitem">
-<div class="csl-left-margin">[1] </div><div class="csl-right-inline">F. A. Bischoff, <span>“Computing accurate molecular properties in real space using multiresolution analysis,”</span> vol. 79, Elsevier, 2019, pp. 3–52. Available: <a href="https://linkinghub.elsevier.com/retrieve/pii/S006532761930019X">https://linkinghub.elsevier.com/retrieve/pii/S006532761930019X</a></div>
+<div class="csl-left-margin">1. </div><div class="csl-right-inline"><a href="https://linkinghub.elsevier.com/retrieve/pii/S006532761930019X">F. A. Bischoff Elsevier, 2019, pp. 3–52</a>.</div>
+</div>
+<div id="ref-farhaz2025" class="csl-entry" role="listitem">
+<div class="csl-left-margin">2. </div><div class="csl-right-inline">R. Farhaz, F. A. Bischoff, S. Blaschke, S. Stopkowicz, <span>“Quantification of the basis set error for molecules in strong magnetic fields and general orientation,”</span> <em>The Journal of Chemical Physics</em> 163 (2025): 034308, <a href="https://doi.org/10.1063/5.0274736">https://doi.org/10.1063/5.0274736</a>.</div>
+</div>
+<div id="ref-heitlerlondon1927" class="csl-entry" role="listitem">
+<div class="csl-left-margin">3. </div><div class="csl-right-inline">W. Heitler, F. London, <span>“Wechselwirkung neutraler atome und homöopolare bindung nach der quantenmechanik,”</span> 44 (1927): 455–472.</div>
 </div>
 </div></section></div></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
@@ -640,7 +644,7 @@ f^n (x)= \sum_k \sum_l  s^n_{kl} ~ \phi^n_{kl}(x)
       &nbsp;
     </div>   
     <div class="nav-footer-center">
-<p><span class="math inline">\(\textcopyright\)</span> Raunak Farhaz | Berlin 2026</p>
+<p><span class="math inline">\copyright</span> Raunak Farhaz | Berlin 2026</p>
 </div>
     <div class="nav-footer-right">
       &nbsp;

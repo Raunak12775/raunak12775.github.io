@@ -1,0 +1,27 @@
+---
+title: ""
+listing: 
+    contents: teach/**/*.qmd
+    sort: "date desc"
+    type: grid
+    categories: true
+    sort-ui: true
+    filter-ui: true
+    fields: [date, title, subtitle, image, categories]
+    feed: true
+page-layout: full
+title-block-banner: false
+toc: false
+---
+
+
+## How to navigate?
+
+|**Type**|**Details**|
+|:-------|:----------|
+|bigbook|continuous dynamic book|
+|brownpaper|lecture notes on physical & computational chemistry|
+|greenpaper|modern day research and paper reading opinions|
+|bluepaper|lecture notes on maths, computer science and physics|
+
+To download articles in `.pdf` file click at the top-right side <span class="badge bg-transparent text-dark border border-dark">Typst</span> button. [The articles are written completely by me without large language models (LLM).]{style="color:red;"}

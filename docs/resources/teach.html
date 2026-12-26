@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>learn – Raunak Farhaz</title>
+<title>teach – Raunak Farhaz</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -28,7 +28,7 @@ ul.task-list li input[type="checkbox"] {
 
 <script src="../site_libs/quarto-nav/quarto-nav.js"></script>
 <script src="../site_libs/quarto-nav/headroom.min.js"></script>
-<link href="../images/favicon.svg" rel="icon" type="image/svg+xml">
+<link href="../images/favicon-2.svg" rel="icon" type="image/svg+xml">
 <script src="../site_libs/quarto-listing/list.min.js"></script>
 <script src="../site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="../site_libs/clipboard/clipboard.min.js"></script>
@@ -41,7 +41,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-2ed7f7ae727038b1aa95f4c24ad3a3a6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-24c249589b9a455e79c8a91215b3d1da.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-e8034615b67b91dc61d32bf5e3feff7c.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "language": {
     "search-no-results-text": "No results",
@@ -88,8 +88,22 @@ ul.task-list li input[type="checkbox"] {
   </script>
 <style>html{ scroll-behavior: smooth; }</style>
 
-  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.js"></script>
+  <script>document.addEventListener("DOMContentLoaded", function () {
+ var mathElements = document.getElementsByClassName("math");
+ var macros = [];
+ for (var i = 0; i < mathElements.length; i++) {
+  var texText = mathElements[i].firstChild;
+  if (mathElements[i].tagName == "SPAN") {
+   katex.render(texText.data, mathElements[i], {
+    displayMode: mathElements[i].classList.contains('display'),
+    throwOnError: false,
+    macros: macros,
+    fleqn: false
+   });
+}}});
+  </script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.css">
 
 <script type="text/javascript">
 const typesetMath = (el) => {
@@ -118,7 +132,7 @@ window.Quarto = {
 };
 </script>
 
-<link rel="alternate" type="application/rss+xml" title="Raunak Farhaz" href="learn.xml" data-external="1"></head>
+<link rel="alternate" type="application/rss+xml" title="Raunak Farhaz" href="teach.xml" data-external="1"></head>
 
 <body class="nav-fixed quarto-light">
 
@@ -128,8 +142,8 @@ window.Quarto = {
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a href="../index.html" class="navbar-brand navbar-brand-logo">
-    <img src="../images/favicon.svg" alt="" class="navbar-logo light-content">
-    <img src="../images/favicon.svg" alt="" class="navbar-logo dark-content">
+    <img src="../images/favicon-2.svg" alt="" class="navbar-logo light-content">
+    <img src="../images/favicon-2.svg" alt="" class="navbar-logo dark-content">
     </a>
   </div>
           <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
@@ -139,7 +153,7 @@ window.Quarto = {
             <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
     <a class="nav-link" href="../index.html"> 
-<span class="menu-text"><strong>Raunak Farhaz</strong></span></a>
+<span class="menu-text"><strong>Dr.&nbsp;Raunak Farhaz</strong></span></a>
   </li>  
 </ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
@@ -152,8 +166,8 @@ window.Quarto = {
 <span class="menu-text">Publications</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link active" href="../resources/learn.html" aria-current="page"> 
-<span class="menu-text">Learn</span></a>
+    <a class="nav-link active" href="../resources/teach.html" aria-current="page"> 
+<span class="menu-text">Teaching</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="../resources/blog.html"> 
@@ -181,10 +195,6 @@ window.Quarto = {
 <section id="how-to-navigate" class="level2">
 <h2 class="anchored" data-anchor-id="how-to-navigate">How to navigate?</h2>
 <table class="caption-top table">
-<colgroup>
-<col style="width: 42%">
-<col style="width: 57%">
-</colgroup>
 <thead>
 <tr class="header">
 <th style="text-align: left;"><strong>Type</strong></th>
@@ -194,48 +204,23 @@ window.Quarto = {
 <tbody>
 <tr class="odd">
 <td style="text-align: left;">bigbook</td>
-<td style="text-align: left;">a dynamic book where I add stuffs in a continuous manner and not in discrete articles.</td>
+<td style="text-align: left;">continuous dynamic book</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">brownpaper</td>
-<td style="text-align: left;">tutorials or lecture notes on computational/theoretical chemistry and related topics</td>
+<td style="text-align: left;">lecture notes on physical &amp; computational chemistry</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">greenpaper</td>
-<td style="text-align: left;">modern day research and my paper reading thoughts (<strong>Opinions Warning!</strong>)</td>
+<td style="text-align: left;">modern day research and paper reading opinions</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">bluepaper</td>
-<td style="text-align: left;">notes on maths and physics</td>
+<td style="text-align: left;">lecture notes on maths, computer science and physics</td>
 </tr>
 </tbody>
 </table>
-<div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-Note
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p>All articles are downloadable in <code>.pdf</code> file format except bigbook and whitepaper. Please find the clickable <span class="badge bg-transparent text-dark border border-dark">Typst</span> button on the top-right side of each article.</p>
-</div>
-</div>
-<div class="callout callout-style-default callout-important callout-titled" title="Disclaimer">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Important</span>Disclaimer
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p><span style="color:red;"><strong>The articles are solely written by me without any usage of large language models (LLM).</strong></span></p>
-</div>
-</div>
+<p>To download articles in <code>.pdf</code> file click at the top-right side <span class="badge bg-transparent text-dark border border-dark">Typst</span> button. <span style="color:red;">The articles are written completely by me without large language models (LLM).</span></p>
 
 
 
@@ -265,7 +250,7 @@ Note
     </div>
 </div>
 <div class="list grid quarto-listing-cols-3">
-<div class="g-col-1" data-index="0" data-categories="YmlnYm9vaw==" data-listing-date-sort="1790373600000" data-listing-file-modified-sort="1783717267377" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="8" data-listing-word-count-sort="1564">
+<div class="g-col-1" data-index="0" data-categories="YmlnYm9vaw==" data-listing-date-sort="1798239600000" data-listing-file-modified-sort="1783717267377" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="8" data-listing-word-count-sort="1564">
 <a href="../resources/teach/sciplots/plotting-story.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -285,7 +270,7 @@ Learning how to plot for publication from Day 1 of research
 </div>
 <div class="card-attribution card-text-small end">
 <div class="listing-date">
-Sep 26, 2026
+Dec 26, 2026
 </div>
 </div>
 </div>
@@ -831,7 +816,7 @@ Jan 11, 2025
       &nbsp;
     </div>   
     <div class="nav-footer-center">
-<p><span class="math inline">\(\textcopyright\)</span> Raunak Farhaz | Berlin 2026</p>
+<p><span class="math inline">\copyright</span> Raunak Farhaz | Berlin 2026</p>
 </div>
     <div class="nav-footer-right">
       &nbsp;

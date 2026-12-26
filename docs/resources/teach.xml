@@ -6,11 +6,11 @@
       version="2.0">
 <channel>
 <title>Raunak Farhaz</title>
-<link>https://raunakfarhaz.com/resources/learn.html</link>
-<atom:link href="https://raunakfarhaz.com/resources/learn.xml" rel="self" type="application/rss+xml"/>
+<link>https://raunakfarhaz.com/resources/teach.html</link>
+<atom:link href="https://raunakfarhaz.com/resources/teach.xml" rel="self" type="application/rss+xml"/>
 <description></description>
 <generator>quarto-1.9.38</generator>
-<lastBuildDate>Fri, 25 Sep 2026 22:00:00 GMT</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 23:00:00 GMT</lastBuildDate>
 <item>
   <title>Scientific Plotting</title>
   <dc:creator>Raunak Farhaz</dc:creator>
@@ -305,7 +305,7 @@ font-style: inherit;">'tight'</span>)</span></code></pre></div></div>
  ]]></description>
   <category>bigbook</category>
   <guid>https://raunakfarhaz.com/resources/teach/sciplots/plotting-story.html</guid>
-  <pubDate>Fri, 25 Sep 2026 22:00:00 GMT</pubDate>
+  <pubDate>Fri, 25 Dec 2026 23:00:00 GMT</pubDate>
   <media:content url="https://raunakfarhaz.com/resources/teach/sciplots/cover.jpg" medium="image" type="image/jpeg"/>
 </item>
 <item>

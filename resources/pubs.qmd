@@ -6,6 +6,8 @@ toc: false
 
 **Farhaz, R.** *Multiresolution Analysis in Extreme Magnetic Fields* [[PDF](https://edoc.hu-berlin.de/items/c88ce401-e0c8-4ef1-a965-201872bb12b3)]
 
+> *Multiresolution Analysis in Extreme Magnetic Fields* - Doctoral Defense HU Berlin, Germany [PDF](talksPosters/phd-defense-t.pdf) **2026**
+
 ## Articles
 
 1. Sardar, R.; Banik, R.; **Farhaz, R.**; Ghosh, S. *Drug-Induced Micelle-to-Supermicelle Transition in Cetyltrimethylammonium Bromide (CTAB): Comparative Study with Acetylenic Gemini Surfactant via Experimental and DFT Approaches* **Langmuir** [[PDF](https://pubs.acs.org/doi/10.1021/acs.langmuir.6c02934)] **2026**
@@ -20,8 +22,7 @@ Geometry Optimization Study* -->
 
 ## Talks
 
-1. *Multiresolution Analysis in Extreme Magnetic Fields* - Doctoral Defense HU Berlin, Germany [PDF](talksPosters/phd-defense-t.pdf) **2026**
-
+1. *Molecular Bonding and Structures in Extreme Magnetic Fields using Real-Space Methods* - invited talk at Saalfrank Group, Potsdam University, Germany **2026**   
 
 ## Posters
 

@@ -1,37 +1,26 @@
 ---
 title: "Research Interests"
 bibliography: reference.bib
-csl: ieee.csl
+csl: angewandte-chemie.csl
 number-sections: false
+toc: false
 ---
 
+I loved mathematics since school days and wanted to keep doing something with it in future as well. So, during my university days I wanted to learn something mathematical about chemistry. Finally, I found _quantum chemistry_ and _statistical thermodynamics_ to be my escape. 
 
-## Multiresolution Analysis
+## Studying Basis Set Errors
 
-Multiresolution Analysis (MRA) brings an effective way to solve Schrödinger equation.
+My doctoral research concerned on quantifying Gaussian type (GTO) basis sets' accuracy against complete-basis set (CBS) limit results of Multresolution Analysis (MRA). @bischoff2019 The systems under consideration for the studies were molecules under extreme magnetic fields ($B \approx 235 ~\mathrm{kT}$), where the errors from the GTOs can be so larger that the results are unable to interpret correct physics. I have shown that for larger systems beyond diatomics and higher spin states the threshold of reliability can be as lower as $B=0.5~\mathrm{B_0}$. @farhaz2025   
 
-$$
-\hat{H}\Psi=E\Psi
-$${#eq-se}
+## Chemical Bonding Pedagogy
 
-It is a real space numerical method used to project functions and operators with arbitrary precision given by the following formula.
-
-$$
-f^n (x)= \sum_k \sum_l  s^n_{kl} ~ \phi^n_{kl}(x)
-$${#eq-function-projection}
-
-where $f^n (x)$ is the function resolved at $n^{th}$ level, $\phi^n_{kl}(x)$ are the scaling functions and $s^n_{kl}$ are the scaling coefficients. The scaling or basis functions are derived from Legendre Polynomials. For a detailed overview, book chapter written by Bischoff @bischoff2019 is a good starting point. Assuming the potential energy function in the system of interest is $\hat{V}=V(r)$ and the rearrangement of @eq-se will give the following expression
-
-$$
-(\hat{T} + \hat{V})\Psi = E\Psi \quad \Longleftrightarrow \quad \Psi = -(\hat{T} - E)^{-1}\hat{V}\Psi \quad \Longleftrightarrow \quad \Psi = - G_{\mu} \hat{V} \Psi
-$${#eq-mra}
-
-::: {.callout-note icon=false title="Note"}
-Point to be noted here is that $V(r)$ can be any form of potential - Particle in a box, Simple harmonic oscillator, Hydrogen atom, Coulomb and Exchange from Hartree-Fock method etc.
+::: {.callout-important title="Theodor Svedberg, Swedish Chemist" icon="false"}
+"There are no disciplines in nature, only phenomena."
 :::
 
-The resulting equation above can be algorithmically considered to be a fixed point iteration problem. It can be self-consistently solved with a given good guess of $\Psi$. At the end, MRA would produce results in complete basis set (CBS)  limit being a real space grid based method.
+Unfortunately, we have a lot of disciplines in our science research at present and every discipline usually circle around a central question. For physics - 'what are the laws or is the ultimate law of nature?', for biology - 'what is life?', and for mathematics - 'what is the language of our world?'. For chemistry, things began a bit differently, it started with alchemy - people mixing things to create newer things. Sometimes it came out to lift your mood, and sometimes it became a source of destruction. It was always majorly an experimental subject. But the advent of _quantum mechanics_ gave chemistry a formal (mathematical) method to describe chemical behaviour. @heitlerlondon1927 With the advent of digital computers, the topic of computational chemistry made a boom. The debate about the presence of physical atom between Ernst Mach and Ludwig Boltzmann is similar to the topic of **chemical bonding** computational chemistry research. I believe that - 'what is a chemical bond?' is the central question of chemistry discipline. And my personal interest would be to make people understand 'how a chemical bond is formed?' in pedagogy. There is a lot of research done on the physical nature of chemical bonding by many computational chemists ranging from _Pauling_, _Coulson_, _Hellmann_, _Kutzelnigg_, _Ruedenberg_, and many more. Unfortunately, their works have not entered the graduate courses for physical chemistry textbooks. I anticipate that it would improve the understanding of young budding chemists about the necessity of having theoretical chemistry in an otherwise experimental subject.    
 
-## Molecules in strong magnetic Field
+## Numerical Methods in Quantum Chemistry
 
-Besides covalent and ionic bonding, there exists a third kind of distinct bonding which occurs primarily in presence of strong magnetic fields. There is a rehybridization of antibonding orbitals in the systems which are non-bonded in ambient atmospheres. For example, singlet He~2~, it does not have a primary binding interaction according to Molecular Orbital Theory (MOT). But it shows strong primary binding interaction with the increase in $\mathbf{B}$ values.
+With the introduction of Linear Combination of Atomic Orbitals (LCAO) in Molecular Orbital Theory (MOT) and Gaussian functions, the analytical integral calculations for two electron interactions became faster. This made the computational chemistry of thousands of electrons a routine thing. On the other hand numerical methods such as finite difference, finite element, and other grid based methods are not popularized enough because of their 'curse of dimensions' as the coefficients increase exponential to the number of dimensions. But in recent days, numerical grid based method based on multiwavelet bases called MRA became popular because of its adaptive resolution and highly accurate electronic structure calculation results. I am interested in the numerical methods in quantum chemistry. 
+

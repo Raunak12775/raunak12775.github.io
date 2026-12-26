@@ -30,7 +30,7 @@ ul.task-list li input[type="checkbox"] {
 
 <script src="../../../site_libs/quarto-nav/quarto-nav.js"></script>
 <script src="../../../site_libs/quarto-nav/headroom.min.js"></script>
-<link href="../../../images/favicon.svg" rel="icon" type="image/svg+xml">
+<link href="../../../images/favicon-2.svg" rel="icon" type="image/svg+xml">
 <script src="../../../site_libs/clipboard/clipboard.min.js"></script>
 <script src="../../../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
@@ -41,7 +41,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-2ed7f7ae727038b1aa95f4c24ad3a3a6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../../site_libs/bootstrap/bootstrap-24c249589b9a455e79c8a91215b3d1da.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-e8034615b67b91dc61d32bf5e3feff7c.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "language": {
     "search-no-results-text": "No results",
@@ -59,8 +59,22 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 
-  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.js"></script>
+  <script>document.addEventListener("DOMContentLoaded", function () {
+ var mathElements = document.getElementsByClassName("math");
+ var macros = [];
+ for (var i = 0; i < mathElements.length; i++) {
+  var texText = mathElements[i].firstChild;
+  if (mathElements[i].tagName == "SPAN") {
+   katex.render(texText.data, mathElements[i], {
+    displayMode: mathElements[i].classList.contains('display'),
+    throwOnError: false,
+    macros: macros,
+    fleqn: false
+   });
+}}});
+  </script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.css">
 
 <script type="text/javascript">
 const typesetMath = (el) => {
@@ -99,8 +113,8 @@ window.Quarto = {
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a href="../../../index.html" class="navbar-brand navbar-brand-logo">
-    <img src="../../../images/favicon.svg" alt="" class="navbar-logo light-content">
-    <img src="../../../images/favicon.svg" alt="" class="navbar-logo dark-content">
+    <img src="../../../images/favicon-2.svg" alt="" class="navbar-logo light-content">
+    <img src="../../../images/favicon-2.svg" alt="" class="navbar-logo dark-content">
     </a>
   </div>
           <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
@@ -110,7 +124,7 @@ window.Quarto = {
             <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
     <a class="nav-link" href="../../../index.html"> 
-<span class="menu-text"><strong>Raunak Farhaz</strong></span></a>
+<span class="menu-text"><strong>Dr.&nbsp;Raunak Farhaz</strong></span></a>
   </li>  
 </ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
@@ -123,8 +137,8 @@ window.Quarto = {
 <span class="menu-text">Publications</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../../../resources/learn.html"> 
-<span class="menu-text">Learn</span></a>
+    <a class="nav-link" href="../../../resources/teach.html"> 
+<span class="menu-text">Teaching</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="../../../resources/blog.html"> 
@@ -201,7 +215,7 @@ window.Quarto = {
 </ol>
 <p>The second question raised even more questions such as - how can I create a research question? How do I know its validity and relevance? These are tough questions and I still have no good answers to them. So, I did what seemed to be the most straightforward way - explore. I started exploring different things ranging from programming to new theories of everything in physics to even science philosophy. The more I tried to understand these diverse things, the more divergent I felt. At some point when these things were too much (<em>in my second year of the PhD</em>), I felt completely at a loss. Then I started getting back to my main research topic. I always thought that with the basic knowledge I acquired, I could nail down my PhD project. And it turned out to be true for many scientist colleagues of my generation. So, I just obeyed orders and suggestions from my supervisor and successfully published my first paper. I was happy that the project was finished, but I was discontent as well.</p>
 <p>But my discontent would not write my thesis, which I needed to have if I wanted to obtain my degree. So I started writing my thesis, and while writing I eventually got bored and started reading different books again (<em>like I finished Solaris by Stanislaw Lem</em>). At that moment, there was a sudden realization that I was somehow stuck in a loop of what I already knew in science and I am going to be there forever if I do not go beyond what I know. And then I felt the real meaning of a PhD. It is not about finishing a project. It was neither about travelling to conferences nor meeting new scientists and networking and all these things. It was for me to know myself and have an opinion - scientific or personal or of any kind. The tools that I harnessed during my PhD are not only reading and writing but also observing myself from a third perspective. And then I realised that I needed to find my own research question rather than following someone’s advice. I mean surely following advices from senior researchers pay well for writing plenty of research articles and increase career metrics. But what it does is puts you in the bracket of their research and kills the whole point of scientific exploration.</p>
-<p>Therefore, I think that if given a chance, I will do a PhD again because it brought me much closer to myself than anything else in my life. On the 26th of April 2026, I successfully defended my PhD thesis with my parents, brother and partner being present. It will be a very memorable event in my life.</p>
+<p>Therefore, I think that if given a chance, I will do a PhD again because it brought me much closer to myself than anything else in my life. On the 21st of April 2026, I successfully defended my PhD thesis in the presence of my parents, brother and partner. It will be surely a memorable event in my life forever.</p>
 
 
 
@@ -613,7 +627,7 @@ window.Quarto = {
       &nbsp;
     </div>   
     <div class="nav-footer-center">
-<p><span class="math inline">\(\textcopyright\)</span> Raunak Farhaz | Berlin 2026</p>
+<p><span class="math inline">\copyright</span> Raunak Farhaz | Berlin 2026</p>
 </div>
     <div class="nav-footer-right">
       &nbsp;

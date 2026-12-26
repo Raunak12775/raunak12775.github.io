@@ -8,12 +8,12 @@ csl: resources/ieee.csl
 website:
   title: "Raunak Farhaz"
   site-url: https://raunakfarhaz.com
-  favicon: images/favicon.svg
+  favicon: images/favicon-2.svg
   search: false
-  page-footer: $\textcopyright$ Raunak Farhaz | Berlin 2026
+  page-footer: $\copyright$ Raunak Farhaz | Berlin 2026
   navbar:
     title: false
-    logo: images/favicon.svg
+    logo: images/favicon-2.svg
     left:
       - icon: ""
       - href: index.qmd
@@ -22,12 +22,15 @@ website:
         href: resources/research.qmd
       - text: "Publications"
         href: resources/pubs.qmd
-      - text: "Learn"
-        href: resources/learn.qmd
+      - text: "Teaching"
+        href: resources/teach.qmd
       - text: "Blog"
         href: resources/blog.qmd
 format:
   html:
+    html-math-method:
+      method: katex
+      
     theme:
         # - cosmo
         - styles.scss
@@ -38,6 +41,5 @@ format:
     code-overflow: scroll
     highlight-style: breeze
     code-copy: true
-  
     
 
