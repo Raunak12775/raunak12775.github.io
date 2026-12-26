@@ -8,12 +8,12 @@ csl: resources/ieee.csl
 website:
   title: "Raunak Farhaz"
   site-url: https://raunakfarhaz.com
-  favicon: images/favicon-2.svg
+  favicon: images/flag-earth.png
   search: false
   page-footer: $\copyright$ Raunak Farhaz | Berlin 2026
   navbar:
     title: false
-    logo: images/favicon-2.svg
+    logo: images/flag-earth.png
     left:
       - icon: ""
       - href: index.qmd
